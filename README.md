@@ -1,0 +1,1 @@
+# -MERIK_KONKURS_bot
